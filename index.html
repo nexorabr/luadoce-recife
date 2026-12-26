@@ -1,0 +1,132 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Lua Doce Doceria | Recife</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cherry+Bomb+One&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--vinho:#3a0f24;--vinho2:#531634;--rosa:#e8609a;--rosa-c:#f7c6dc;--moranGo:#d8283f;--creme:#fff3ec;--tx:#2b0e1c}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font-family:Outfit,sans-serif;background:var(--creme);color:var(--tx);line-height:1.55;font-size:17px;padding:0}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:"Cherry Bomb One",cursive;font-weight:400;line-height:1.08}
+.w{width:min(1120px,100% - 40px);margin-inline:auto}
+section{padding:72px 0}
+.k{font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;font-weight:600;color:var(--moranGo);margin-bottom:14px}
+.esc .k{color:var(--rosa-c)}
+.btn{display:inline-block;background:var(--rosa);color:var(--vinho);font-weight:600;padding:16px 28px;border-radius:6px;text-decoration:none;box-shadow:5px 5px 0 var(--vinho2)}
+.esc .btn{box-shadow:5px 5px 0 var(--rosa-c);background:var(--rosa);}
+.btn.l{background:transparent;color:inherit;border:2px solid currentColor;box-shadow:none}
+.top{background:var(--vinho);color:var(--creme);padding:0}
+.top .pic0{aspect-ratio:4/4.4;overflow:hidden}
+.top .pic0 img{width:100%;height:100%;object-fit:cover;object-position:50% 88%}
+.tt{padding:40px 0 56px}.tt .w{width:min(1120px,100% - 40px)}
+.top h1{font-size:clamp(2.7rem,12vw,4.6rem);margin-bottom:18px}
+.top h1 span{color:var(--rosa)}
+.top p.s{max-width:34ch;margin-bottom:26px;color:#f3d9e5}
+.bt{display:flex;gap:14px;flex-wrap:wrap}
+.faixa{background:var(--rosa);color:var(--vinho);padding:26px 0;text-align:center}
+.faixa .w{display:flex;justify-content:center;align-items:baseline;gap:14px;flex-wrap:wrap}
+.faixa b{font-family:"Cherry Bomb One";font-size:3rem;font-weight:400;line-height:1}
+.faixa span{font-weight:500}
+h2{font-size:clamp(2rem,8vw,3.2rem);margin-bottom:12px}
+.sub{max-width:46ch;margin-bottom:32px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.card{background:#fff;border:2px solid var(--vinho);box-shadow:6px 6px 0 var(--rosa);border-radius:4px;display:flex;flex-direction:column;min-width:0;overflow:hidden}
+.card.wide{grid-column:1/-1}
+.card .pic{aspect-ratio:4/5;overflow:hidden}
+.card.wide .pic{aspect-ratio:16/9}
+.card .pic img{width:100%;height:100%;object-fit:cover}
+.cb{padding:16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.cb h3{font-size:1.25rem;color:var(--vinho)}
+.cb p{font-size:.92rem;flex:1}
+.b2{margin-top:8px;display:inline-block;text-align:center;background:var(--vinho);color:var(--creme);padding:12px;border-radius:4px;text-decoration:none;font-weight:600;font-size:.95rem}
+.esc{background:var(--vinho);color:var(--creme)}
+.casa{display:grid;gap:30px}
+.casa .pic{aspect-ratio:1/1;overflow:hidden;border-radius:50%;border:6px solid var(--rosa);max-width:420px;margin-inline:auto;width:100%}
+.casa .pic img{width:100%;height:100%;object-fit:cover}
+.casa p{margin-bottom:14px;max-width:48ch}
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.gal div{overflow:hidden;aspect-ratio:1/1;border-radius:4px}
+.gal div:nth-child(1){grid-column:1/-1;aspect-ratio:16/9}
+.gal img{width:100%;height:100%;object-fit:cover}
+.dep{display:grid;gap:18px}
+.dep blockquote{background:var(--vinho2);padding:26px;border-radius:4px;border-left:6px solid var(--rosa)}
+.dep p{margin-bottom:14px}
+.dep cite{font-style:normal;font-weight:600;color:var(--rosa-c);font-size:.92rem}
+form[data-pedido]{background:#fff;border:2px solid var(--vinho);box-shadow:8px 8px 0 var(--rosa);padding:26px;border-radius:4px;max-width:640px}
+fieldset{border:0;padding:0;margin-bottom:16px}legend{font-family:"Cherry Bomb One";font-size:1.4rem;margin-bottom:10px}
+fieldset label{display:block;padding:12px 14px;border:2px solid #e6cfd9;border-radius:4px;margin-bottom:8px;cursor:pointer}
+label:has(input[type=checkbox]:checked){background:var(--vinho);color:var(--creme);border-color:var(--vinho)}
+label:has(:focus-visible){outline:3px solid var(--moranGo);outline-offset:2px}
+fieldset input{margin-right:10px;accent-color:var(--rosa)}
+form input[type=text]{width:100%;padding:13px;border:2px solid #e6cfd9;border-radius:4px;font:inherit;margin:6px 0 14px}
+[data-msg]{background:var(--creme);padding:14px;border-radius:4px;margin-bottom:16px;font-size:.95rem}
+form [data-envia]{display:block;text-align:center;background:var(--rosa);color:var(--vinho);padding:16px;border-radius:4px;font-weight:600;text-decoration:none;box-shadow:4px 4px 0 var(--vinho)}
+details{border-bottom:2px solid var(--vinho);padding:18px 0;max-width:720px}
+summary{font-family:"Cherry Bomb One";font-size:1.25rem;cursor:pointer;color:var(--vinho)}
+details p{margin-top:10px}
+.hor{display:grid;gap:26px}
+.hor ul{list-style:none;padding:0}.hor li{display:flex;justify-content:space-between;gap:14px;padding:12px 0;border-bottom:1px solid rgba(255,243,236,.25)}
+.hor li b{font-weight:500}
+footer{background:#220916;color:#d9b9c8;padding:34px 0 120px;text-align:center;font-size:.9rem}
+.fixo{position:fixed;left:14px;right:14px;bottom:14px;background:var(--rosa);color:var(--vinho);text-align:center;padding:15px;border-radius:6px;font-weight:600;text-decoration:none;box-shadow:4px 4px 0 var(--vinho);transform:translateY(170%);transition:transform .35s;z-index:20}
+.fixo.on{transform:none}
+@media(min-width:860px){
+ .top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:min(100vh,860px);align-items:stretch}
+ .top .pic0{order:2;aspect-ratio:auto;height:100%}
+ .tt{display:flex;flex-direction:column;justify-content:center;padding:60px 0}.tt .w{width:auto;margin-left:max(40px,calc((100vw - 1120px)/2));margin-right:40px}
+ .grid{grid-template-columns:repeat(3,minmax(0,1fr))}.card.wide{grid-column:auto}.card.wide .pic{aspect-ratio:4/5}
+ .casa{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:70px}
+ .gal{grid-template-columns:repeat(4,minmax(0,1fr))}.gal div:nth-child(1){grid-column:span 2;aspect-ratio:auto}
+ .dep{grid-template-columns:repeat(3,minmax(0,1fr))}.hor{grid-template-columns:1fr 1fr}
+ .fixo{display:none}
+}
+</style></head><body>
+<header class="top"><div class="pic0"><img src="img/hero.jpg" alt="Bolo red velvet com cobertura cremosa e morangos" width="851" height="1505"></div>
+<div class="tt"><div class="w"><p class="k" data-abre="0" style="color:var(--rosa-c)">Doceria em Recife</p><h1 data-abre="1">Lua <span>Doce</span> Doceria</h1>
+<p class="s" data-abre="2">Bolos, doces, copos de sobremesa e salgados feitos com carinho. Peça pelo WhatsApp.</p>
+<div class="bt" data-abre="3"><a data-btn class="btn" href="https://wa.me/5581985839711?text=Oi%2C%20Lua%20Doce%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a><a data-btn class="btn l" href="#vitrine">Ver a vitrine</a></div></div></div></header>
+<div class="faixa"><div class="w"><b>5,0</b><span>no Google, com 202 avaliações</span></div></div>
+<section id="vitrine"><div class="w"><p class="k">A vitrine</p><h2>O que tem na Lua Doce</h2><p class="sub">Toque em pedir e a mensagem já vai pronta para o WhatsApp. Valores e disponibilidade a gente passa na conversa.</p>
+<div class="grid">
+<article class="card " data-entra="foto"><div class="pic"><img src="img/rv2.jpg" alt="Bolo red velvet" loading="lazy"></div><div class="cb"><h3>Bolo red velvet</h3><p>Cobertura cremosa e morangos por cima.</p><a data-btn class="b2" href="https://wa.me/5581985839711?text=Oi%2C%20Lua%20Doce%21%20Vim%20pelo%20site%20e%20quero%20pedir%20o%20bolo%20red%20velvet.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article>
+<article class="card " data-entra="foto"><div class="pic"><img src="img/brownie.jpg" alt="Brownie com o selo da casa" loading="lazy"></div><div class="cb"><h3>Brownie com o selo da casa</h3><p>Embalado individual, com o selo da Lua Doce.</p><a data-btn class="b2" href="https://wa.me/5581985839711?text=Oi%2C%20Lua%20Doce%21%20Vim%20pelo%20site%20e%20quero%20pedir%20brownie.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article>
+<article class="card " data-entra="foto"><div class="pic"><img src="img/bolo.jpg" alt="Bolo com laço e morangos" loading="lazy"></div><div class="cb"><h3>Bolo com laço e morangos</h3><p>Camadas, creme e morangos, com laço de cetim.</p><a data-btn class="b2" href="https://wa.me/5581985839711?text=Oi%2C%20Lua%20Doce%21%20Vim%20pelo%20site%20e%20quero%20encomendar%20um%20bolo%20com%20morangos.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article>
+<article class="card " data-entra="foto"><div class="pic"><img src="img/caixa.jpg" alt="Caixa de doces" loading="lazy"></div><div class="cb"><h3>Caixa de doces</h3><p>Docinhos arrumados em caixa, para presentear ou para a mesa.</p><a data-btn class="b2" href="https://wa.me/5581985839711?text=Oi%2C%20Lua%20Doce%21%20Vim%20pelo%20site%20e%20quero%20uma%20caixa%20de%20doces.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article>
+<article class="card " data-entra="foto"><div class="pic"><img src="img/copo.jpg" alt="Copo de sobremesa" loading="lazy"></div><div class="cb"><h3>Copo de sobremesa</h3><p>Camadas de creme e brownie, com uva por cima.</p><a data-btn class="b2" href="https://wa.me/5581985839711?text=Oi%2C%20Lua%20Doce%21%20Vim%20pelo%20site%20e%20quero%20pedir%20copos%20de%20sobremesa.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article>
+<article class="card " data-entra="foto"><div class="pic"><img src="img/salgados.jpg" alt="Salgados" loading="lazy"></div><div class="cb"><h3>Salgados</h3><p>Da vitrine quente da casa.</p><a data-btn class="b2" href="https://wa.me/5581985839711?text=Oi%2C%20Lua%20Doce%21%20Vim%20pelo%20site%20e%20quero%20pedir%20salgados.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article>
+</div></div></section>
+<section class="esc"><div class="w casa"><div class="pic" data-entra="foto"><img src="img/selo.jpg" alt="Brownie embalado com o selo Lua Doce" loading="lazy"></div>
+<div><p class="k">A casa</p><h2>Doce de verdade, com o selo da Lua Doce</h2><p>Cada brownie sai embalado com o selo rosa da casa. Dá para encomendar bolo, caixa de doces e kits festa, e na vitrine tem salgado também.</p><p>Fica na Av. José Américo de Almeida, 110, na Macaxeira, em Recife.</p><a data-btn class="btn" href="https://wa.me/5581985839711?text=Oi%2C%20Lua%20Doce%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Falar com a Lua Doce</a></div></div></section>
+<section><div class="w"><p class="k">Mais da casa</p><h2>De pertinho</h2><div class="gal">
+<div data-entra="foto"><img src="img/tortas.jpg" alt="Tortas e doces na vitrine" loading="lazy"></div>
+<div><img src="img/pasteis.jpg" alt="Pastéis fritos em um prato" loading="lazy"></div>
+<div><img src="img/copo2.jpg" alt="Copo de sobremesa com uva" loading="lazy"></div></div></div></section>
+<section class="esc"><div class="w"><p class="k">O que dizem</p><h2>Quem deu 5 estrelas</h2><div class="dep" style="margin-top:28px">
+<blockquote><p>Muitas opções de doces e todos com muita qualidade. Torta de Nutella, Red velvet e o fundue são meus favoritos, os copos da felicidade e a banoffee também merece ser citada pois são uma delícia.</p><cite>Gabriele G. · no Google</cite></blockquote>
+<blockquote><p>Eu não sou fã de doce, mas digo com toda certeza do mundo que os doces de Josi SÃO OS MELHORES DOCES QUE EU JÁ PROVEI.<br>Indico todos, mas os brownies, a torta cockie e o bolo red Velvet têm um cantinho especial no meu coração.<br>Melhor atendimento, ingredientes de qualidade e comida gostosa.<br>TB vale a pena provar os pastéis de festa e as coxinhas.<br>Perfeito!!!!</p><cite>Cinthia V. · no Google</cite></blockquote>
+<blockquote><p>O atendimento é diferenciado e tudo muito aconchegante, as sobremesas e salgados é uma delícia vc não vai se arrepender tudo é feito com muito carinho e amor 😋😋😋 parabéns pelo trabalho lindo que vem entregando e o sabor que é contagiante para sempre voltarmos👏👏👏🍰🍮🧁🍪</p><cite>Jailma L. · no Google</cite></blockquote></div></div></section>
+<section id="pedido"><div class="w"><p class="k">Pedido</p><h2>Monte o seu pedido</h2><p class="sub">Marque o que quer e a mensagem se escreve sozinha.</p>
+<form data-pedido="5581985839711" data-oi="Oi, Lua Doce! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?">
+<fieldset><legend>O que vai hoje?</legend><label><input type="checkbox" value="bolo red velvet" checked>Bolo red velvet</label><label><input type="checkbox" value="brownie">Brownie</label><label><input type="checkbox" value="bolo com morangos">Bolo com morangos</label><label><input type="checkbox" value="caixa de doces">Caixa de doces</label><label><input type="checkbox" value="copo de sobremesa">Copo de sobremesa</label><label><input type="checkbox" value="salgados">Salgados</label></fieldset>
+<label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+<p data-msg aria-live="polite">Oi, Lua Doce! Vim pelo site e quero fazer um pedido.</p>
+<a data-btn data-envia href="https://wa.me/5581985839711" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div></section>
+<section style="background:#fbe3ee"><div class="w"><p class="k">Dúvidas</p><h2>Perguntas rápidas</h2>
+<details><summary>Como faço um pedido?</summary><p>Escolha o item aqui no site e envie a mensagem pelo WhatsApp (81) 98583-9711.</p></details>
+<details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa do WhatsApp.</p></details>
+<details><summary>Fazem entrega?</summary><p>Pergunte no WhatsApp.</p></details>
+<details><summary>Dá para encomendar bolo?</summary><p>Sim, pelo WhatsApp. Conte para quando e para quantas pessoas.</p></details>
+<details><summary>Posso ir até a loja?</summary><p>Pode. Fica na Av. José Américo de Almeida, 110, Macaxeira, Recife.</p></details></div></section>
+<section class="esc"><div class="w hor"><div><p class="k">Horário e endereço</p><h2>Venha nos visitar</h2><p>Av. José Américo de Almeida, 110<br>Macaxeira, Recife - PE, 52090-320</p><p style="margin-top:14px"><a data-btn class="btn" href="https://wa.me/5581985839711?text=Oi%2C%20Lua%20Doce%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Chamar no WhatsApp</a></p></div>
+<ul><li><b>Segunda a sábado</b><span>14h às 20h</span></li><li><b>Domingo</b><span>14h às 22h</span></li></ul></div></section>
+<footer>Lua Doce Doceria · Recife</footer>
+<a class="fixo" data-btn href="https://wa.me/5581985839711?text=Oi%2C%20Lua%20Doce%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+<script>addEventListener("scroll",()=>document.querySelector(".fixo").classList.toggle("on",scrollY>700),{passive:true})</script>
+<script src="kit.js" defer></script><!-- contador-nx --><script>(function(){if(window.__nx)return;window.__nx=1;try{if(/[?&]eu=1/.test(location.search))localStorage.nxEu=1;if(localStorage.nxEu||navigator.webdriver)return}catch(_){}
+var U='https://script.google.com/macros/s/AKfycbyFytInwyWP-kM-YPjTfCUeLyS7k-RDUWj7mnm_q9KVO40GN4NDI3y2jcAiJPwiyg-n/exec',s=location.pathname.split('/')[1]||location.hostname,t0=Date.now(),mx=0,id=Math.random().toString(36).slice(2,10),a=/Mobi|Android|iPhone/i.test(navigator.userAgent)?'celular':'pc',fim=0;
+function rol(){var h=document.documentElement;mx=Math.max(mx,Math.min(100,Math.round((scrollY+innerHeight)/Math.max(1,h.scrollHeight)*100)))}
+function env(e){var q='?s='+encodeURIComponent(s)+'&e='+e+'&t='+Math.round((Date.now()-t0)/1000)+'&r='+mx+'&id='+id+'&a='+a;try{if(!navigator.sendBeacon(U+q))throw 0}catch(_){try{fetch(U+q,{method:'POST',mode:'no-cors',keepalive:true})}catch(_){}}}
+addEventListener('scroll',rol,{passive:true});rol();env('abriu');
+function sai(){if(fim)return;fim=1;rol();env('saiu')}
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')sai();else fim=0});addEventListener('pagehide',sai)})();</script>
+</body></html>
